@@ -4,26 +4,9 @@ PRODID:-//SV Mensa Kalender//Accenture Zürich (Sihlcity)//DE
 X-WR-CALNAME:Mittagsmenü Accenture Zürich (Sihlcity)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261130T113000
-DTEND:20261130T130000
-DTSTAMP:20261130T164011Z
-UID:Accenture Zürich (Sihlcity)-2026-11-30-827722f78577@sv-mensa-ical
-DESCRIPTION:WORLD\n-----\nKalbsbratwurst\nZwiebelsauce\, Rösti\, Karotten
- -Erbsengemüse\nCHF 18.50\n\n\nGREEN\n-----\nEierschwämmli-Risotto\nEiers
- chwämmli\, Risottoreis\, Sauerrahm\, Kerbel\, Rucola\, Karotten-Erbsengem
- üse\nCHF 12.50\n(Vegetarisch\, Glutenfrei)\n\n\nDAILY BOWL\n----------\nH
- alloumi Bowl\nHalloumiwürfel gebraten & mariniert\, Couscous\, Rucola\, C
- herrytomaten\, Gurken\, Peperoni\, Kichererbsen\, rote Zwiebeln\, Oliven\,
-  Granatapfelkerne\, Sonnenblumenkerne\, Minze\nCHF 10.50\n(Vegetarisch)\n\
- n\nTAGESSUPPE\n----------\nKartoffellauchcremesuppe\nPeterli & Croutons\nC
- HF 6.50\n(Vegetarisch)
-LOCATION:Accenture Zürich (Sihlcity)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
 DTSTART:20261201T113000
 DTEND:20261201T130000
-DTSTAMP:20261130T164011Z
+DTSTAMP:20261201T233420Z
 UID:Accenture Zürich (Sihlcity)-2026-12-01-6c8a564cce54@sv-mensa-ical
 DESCRIPTION:WORLD\n-----\nTENZ MOMOS\nAuswahl Rind\, Poulet und Vegi\, Soj
  asauce\, Tenz Momo Original Chilisauce\nCHF 12.50\n\n\nGREEN\n-----\nTENZ 
@@ -32,6 +15,23 @@ DESCRIPTION:WORLD\n-----\nTENZ MOMOS\nAuswahl Rind\, Poulet und Vegi\, Soj
  ich\, panierte Pouletbruststreifen\, Grana Padano\, Tomaten\, Croutons\, E
  ier\, Schnittlauch\nCHF 10.50\n(Laktosefrei)\n\n\nTAGESSUPPE\n----------\n
  Rindsbouillon mit Gemüsejulienne\nSchnittlauch\nCHF 6.50\n(Laktosefrei)
+LOCATION:Accenture Zürich (Sihlcity)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
+DTSTART:20261202T113000
+DTEND:20261202T130000
+DTSTAMP:20261201T233420Z
+UID:Accenture Zürich (Sihlcity)-2026-12-02-9cda68919462@sv-mensa-ical
+DESCRIPTION:WORLD\n-----\nTikka Masala\nPouletragout\, Indisches Curry\, J
+ ogurt-Tomatensauce\, Basmatireis\, Wokgemüse\nCHF 18.50\n(Glutenfrei\, La
+ ktosefrei)\n\n\nGREEN\n-----\nVegi Special\nVeganes grünes Thai Curry\, S
+ ellerie\, Zucchetti\, Karotten\, Kohlrabi\, Bio Tofu\, Basamtireis\, Wokge
+ müse\nCHF 18.50\n(Vegan\, Glutenfrei\, Laktosefrei)\n\n\nDAILY BOWL\n----
+ ------\nMexican Bowl\nMini Nachos\, Bulgur\, Spinat\, Guacamole\, Tomaten\
+ , Mais\, rote Bohnen\, Salsa\, Frühlingszwiebeln\, Koriander\nCHF 10.50\n
+ \n\nTAGESSUPPE\n----------\nGemüsecurrysuppe\nKoriander & Sesam\nCHF 6.50
+ \n(Vegan\, Glutenfrei\, Laktosefrei)
 LOCATION:Accenture Zürich (Sihlcity)
 END:VEVENT
 END:VCALENDAR
