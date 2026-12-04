@@ -4,26 +4,9 @@ PRODID:-//SV Mensa Kalender//Accenture Zürich (Sihlcity)//DE
 X-WR-CALNAME:Mittagsmenü Accenture Zürich (Sihlcity)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261203T113000
-DTEND:20261203T130000
-DTSTAMP:20261203T044219Z
-UID:Accenture Zürich (Sihlcity)-2026-12-03-a6eaecebf258@sv-mensa-ical
-DESCRIPTION:WORLD\n-----\nSTREETFOOD TUNA ONIGIRI\nTuna\, Sushireis\, Avoc
- ado\, Misomayonnaise\, Nori\, Röstzwiebeln\nCHF 14.50\n(Laktosefrei)\n\n\
- nGREEN\n-----\nSTREETFOOD TOFU ONIGIRI\nTofu\, Sushireis\, Avocado\, Misom
- ayonnaise\, Nori\, Röstzwiebeln\nCHF 14.50\n(Vegan\, Laktosefrei)\n\n\nDA
- ILY BOWL\n----------\nSalm Bowl\nrohe Lachswürfel\, Sushireis\, Spinat\, 
- Edamame\, Mango\, Avocado\, Frühlingszwiebeln\, Sesam mix\, Koriander\, T
- hai Basilikum\, Limette\, Teriyakisauce\nCHF 10.50\n(Laktosefrei)\n\n\nTAG
- ESSUPPE\n----------\nKürbiscremesuppe\nKürbiskerne & -Öl\nCHF 6.50\n(Ve
- getarisch\, Glutenfrei)
-LOCATION:Accenture Zürich (Sihlcity)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
 DTSTART:20261204T113000
 DTEND:20261204T130000
-DTSTAMP:20261203T044219Z
+DTSTAMP:20261204T054651Z
 UID:Accenture Zürich (Sihlcity)-2026-12-04-672cfd927fa2@sv-mensa-ical
 DESCRIPTION:WORLD\n-----\nSihlou is closed\nPelicano is open\nCHF 0.00
 LOCATION:Accenture Zürich (Sihlcity)
