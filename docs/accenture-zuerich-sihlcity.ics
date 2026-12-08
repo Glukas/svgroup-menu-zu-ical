@@ -4,25 +4,9 @@ PRODID:-//SV Mensa Kalender//Accenture Zürich (Sihlcity)//DE
 X-WR-CALNAME:Mittagsmenü Accenture Zürich (Sihlcity)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261207T113000
-DTEND:20261207T130000
-DTSTAMP:20261207T164421Z
-UID:Accenture Zürich (Sihlcity)-2026-12-07-28fcff02b81e@sv-mensa-ical
-DESCRIPTION:WORLD\n-----\nTurkish Lamb & Beef Skewer\nHacklfeischspiess\, 
- Orientalischer Gewürzreis\, Rotkabissalat\, Cacik\nCHF 18.50\n\n\nGREEN\n
- -----\nTurkish Stew\nGemüseneintopf\, Orientalischer Gewürzreis\, Rotkab
- issalat\, Cacik\nCHF 18.50\n(Vegan\, Laktosefrei)\n\n\nDAILY BOWL\n-------
- ---\nFalafel Bowl\nKousama Salat\, Falafel\, Tomatenwürfel\, Hummus\, Lat
- tich\, Granatapfelkernen\, Minze\, Mini Pita Pocket\nCHF 10.50\n(Vegetaris
- ch)\n\n\nTAGESSUPPE\n----------\nLinsengemüsesuppe\nIngwer\, Curry und Ko
- riander\nCHF 6.50\n(Vegan\, Glutenfrei\, Laktosefrei)
-LOCATION:Accenture Zürich (Sihlcity)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
 DTSTART:20261208T113000
 DTEND:20261208T130000
-DTSTAMP:20261207T164421Z
+DTSTAMP:20261208T162115Z
 UID:Accenture Zürich (Sihlcity)-2026-12-08-9f74454461d3@sv-mensa-ical
 DESCRIPTION:WORLD\n-----\nTENZ MOMOS\nRind & Poulet Momos\, Sojasauce\, Or
  iginal Tenz Momo Chilisauce\nCHF 12.50\n(Laktosefrei)\n\n\nGREEN\n-----\nT
@@ -32,6 +16,23 @@ DESCRIPTION:WORLD\n-----\nTENZ MOMOS\nRind & Poulet Momos\, Sojasauce\, Or
  räuter\, rote Zwiebeln\nCHF 10.50\n(Glutenfrei)\n\n\nTAGESSUPPE\n--------
  --\nKartoffellauchcremesuppe\nCroutons und Schnittlauch\nCHF 6.50\n(Vegeta
  risch\, Glutenfrei)
+LOCATION:Accenture Zürich (Sihlcity)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
+DTSTART:20261209T113000
+DTEND:20261209T130000
+DTSTAMP:20261208T162115Z
+UID:Accenture Zürich (Sihlcity)-2026-12-09-a5e47c3e5d63@sv-mensa-ical
+DESCRIPTION:WORLD\n-----\nBeef Satay\nRindfleisch\, Erdnuss Sauce\, Kokosm
+ ilch\, Chili\, Karotten\, Zucchini\, Frühlingszwiebel\, Jasminreis\nCHF 1
+ 8.50\n(Glutenfrei\, Laktosefrei)\n\n\nGREEN\n-----\nTofu Satay\nTofu\, Erd
+ nuss Sauce\, Kokosmilch\, Chili\, Karotten\, Zucchini\, Frühlingszwiebel\
+ , Jasminreis\nCHF 18.50\n(Vegan\, Glutenfrei\, Laktosefrei)\n\n\nDAILY BOW
+ L\n----------\nBeetroot Bowl\nRanden-Carpaccio\, Karotten\, Gurken\, Quino
+ a\, Rucola\, Avocado\, Feta\, Kürbiskerne\, Sprossen\nCHF 10.50\n(Vegetar
+ isch)\n\n\nTAGESSUPPE\n----------\nGemüsebouillon\nFideli und Gemüsebrun
+ oise\nCHF 6.50\n(Vegan\, Laktosefrei)
 LOCATION:Accenture Zürich (Sihlcity)
 END:VEVENT
 END:VCALENDAR
