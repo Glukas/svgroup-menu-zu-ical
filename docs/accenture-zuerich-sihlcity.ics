@@ -4,34 +4,34 @@ PRODID:-//SV Mensa Kalender//Accenture Zürich (Sihlcity)//DE
 X-WR-CALNAME:Mittagsmenü Accenture Zürich (Sihlcity)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261214T113000
-DTEND:20261214T130000
-DTSTAMP:20261214T220408Z
-UID:Accenture Zürich (Sihlcity)-2026-12-14-d60ed9c27810@sv-mensa-ical
-DESCRIPTION:WORLD\n-----\nTonkatsu\nSchweinesteak\, Panko Panade\, Bulldog
- sauce\, Sushireis\, Pak Choi\nCHF 18.50\n(Laktosefrei)\n\n\nGREEN\n-----\n
- Spätzlipfanne\nKäserahmsauce\, Kürbis\, Bohnen\, Karotten\, Champignons
- \, Federkohl-Kürbiskern Pesto\nCHF 18.50\n(Vegetarisch)\n\n\nDAILY BOWL\n
- ----------\nMediterrane Vegi Bowl\nCouscous\, Fetakäse\, Peperoni\, Gurke
- n\, Cherrytomaten\, rote Zwiebeln Pickels\, Rucola\, Oliven\, Pinienkerne\
- , Basilikum\nCHF 10.50\n(Vegetarisch)\n\n\nTAGESSUPPE\n----------\nRindsbo
- uillon\nGemüse-Paysanne\, Kräuter\nCHF 6.50\n(Laktosefrei)
+DTSTART:20261216T113000
+DTEND:20261216T130000
+DTSTAMP:20261216T005740Z
+UID:Accenture Zürich (Sihlcity)-2026-12-16-48ac7720b1f7@sv-mensa-ical
+DESCRIPTION:WORLD\n-----\nX-Mas Menu\nrosagebratenes Roastbeef\, Kräuterj
+ us\, Kartoffelgratin\, zweierlei Karotten\nCHF 18.50\n(Glutenfrei)\n\n\nGR
+ EEN\n-----\nX-Mas Menu\nplanted.weizensteak\, Kräuterjus\, Kartoffelgrati
+ n\, zweierlei Karotten\nCHF 18.50\n(Vegetarisch)\n\n\nDAILY BOWL\n--------
+ --\nOriental Meat Bowl\nBulgur\, Lamm Meatballs\, Taboulé\, Joghurt-Minz-
+ Dip\, Granatapfelkerne\, Kichererbsen\, Koriander\nCHF 10.50\n\n\nTAGESSUP
+ PE\n----------\nBroccolicremesuppe\nSchnittlauch & Croutons\nCHF 6.50\n(Ve
+ getarisch\, Glutenfrei)
 LOCATION:Accenture Zürich (Sihlcity)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261215T113000
-DTEND:20261215T130000
-DTSTAMP:20261214T220408Z
-UID:Accenture Zürich (Sihlcity)-2026-12-15-af8da7748118@sv-mensa-ical
-DESCRIPTION:WORLD\n-----\nTENZ MOMOS\nRind & Poulet Momos\, Sojasauce\, Or
- iginal Tenz Momo Chilisauce\nCHF 12.50\n(Laktosefrei)\n\n\nGREEN\n-----\nT
- ENZ MOMOS\nVegan Momos\, Sojasauce\, Original Tenz Momo Chilisauce\nCHF 12
- .50\n(Vegan\, Laktosefrei)\n\n\nDAILY BOWL\n----------\nBuddha Bowl\nFalaf
- el\, Avocado\, Süsskartoffeln\, rote Linsen\, Randen-Hummus\, Blattsalat\
- , Granatapfelkerne\nCHF 10.50\n(Vegan\, Laktosefrei)\n\n\nTAGESSUPPE\n----
- ------\nKürbiscremesuppe\nKürbiskernen & Kürbisöl\nCHF 6.50\n(Vegetari
- sch\, Glutenfrei)
+DTSTART:20261217T113000
+DTEND:20261217T130000
+DTSTAMP:20261216T005740Z
+UID:Accenture Zürich (Sihlcity)-2026-12-17-cba383834162@sv-mensa-ical
+DESCRIPTION:WORLD\n-----\nSTREETFOOD Hot Dog\nHot Dog \,Chicken Wienerli\,
+  Laugen Baguette\, Coleslaw\, Röstzwiebeln\, BBQ-Mayo\, Essiggurken\, Che
+ ddar\nCHF 14.50\n\n\nGREEN\n-----\nSTREETFOOD not Dog\nSoja Wurst\, Laugen
+  Baguette\, Coleslaw\, Röstzwiebeln\, BBQ-Mayo\, Essiggurken\, Cheddar\nC
+ HF 14.50\n(Vegetarisch)\n\n\nDAILY BOWL\n----------\nTuna Bowl\nThunfisch\
+ , Sushi Reis\, Edamame\, Avocado\, Mango\, Karotten\, Rotkohl\, Frühlings
+ zwiebeln\, Nori-Streifen\, Sesam\nCHF 10.50\n(Glutenfrei\, Laktosefrei)\n\
+ n\nTAGESSUPPE\n----------\nGulaschsuppe\nSauerrahm\, Petersilie\nCHF 6.50
 LOCATION:Accenture Zürich (Sihlcity)
 END:VEVENT
 END:VCALENDAR
