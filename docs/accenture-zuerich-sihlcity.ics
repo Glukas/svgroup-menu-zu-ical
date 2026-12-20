@@ -4,11 +4,13 @@ PRODID:-//SV Mensa Kalender//Accenture Zürich (Sihlcity)//DE
 X-WR-CALNAME:Mittagsmenü Accenture Zürich (Sihlcity)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261218T113000
-DTEND:20261218T130000
-DTSTAMP:20261218T105852Z
-UID:Accenture Zürich (Sihlcity)-2026-12-18-9f292d97ab50@sv-mensa-ical
-DESCRIPTION:WORLD\n-----\nSihlou is closed\nPelicano is open\nCHF 0.00
+DTSTART:20261221T113000
+DTEND:20261221T130000
+DTSTAMP:20261220T103816Z
+UID:Accenture Zürich (Sihlcity)-2026-12-21-a8dd29e15570@sv-mensa-ical
+DESCRIPTION:WORLD\n-----\nBetriebsferien\n"Weihnachten und Neujahr" Frohe 
+ Festtage und einen guten Rutsch. Wir sind am Montag\, 04. Januar 2027 wied
+ er für euch zurück.
 LOCATION:Accenture Zürich (Sihlcity)
 END:VEVENT
 END:VCALENDAR
