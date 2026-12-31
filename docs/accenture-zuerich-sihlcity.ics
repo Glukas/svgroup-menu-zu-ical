@@ -4,10 +4,10 @@ PRODID:-//SV Mensa Kalender//Accenture Zürich (Sihlcity)//DE
 X-WR-CALNAME:Mittagsmenü Accenture Zürich (Sihlcity)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261230T113000
-DTEND:20261230T130000
-DTSTAMP:20261230T123707Z
-UID:Accenture Zürich (Sihlcity)-2026-12-30-9ecf31e27fb5@sv-mensa-ical
+DTSTART:20261231T113000
+DTEND:20261231T130000
+DTSTAMP:20261231T125444Z
+UID:Accenture Zürich (Sihlcity)-2026-12-31-9cd4c49fbf90@sv-mensa-ical
 DESCRIPTION:WORLD\n-----\nBetriebsferien\n"Weihnachten und Neujahr" Frohe 
  Festtage und einen guten Rutsch. Wir sind am Montag\, 04. Januar 2027 wied
  er für euch zurück.
@@ -15,10 +15,10 @@ LOCATION:Accenture Zürich (Sihlcity)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mittagsmenü: Accenture Zürich (Sihlcity)
-DTSTART:20261231T113000
-DTEND:20261231T130000
-DTSTAMP:20261230T123707Z
-UID:Accenture Zürich (Sihlcity)-2026-12-31-9cd4c49fbf90@sv-mensa-ical
+DTSTART:20270101T113000
+DTEND:20270101T130000
+DTSTAMP:20261231T125444Z
+UID:Accenture Zürich (Sihlcity)-2027-01-01-abf4633d0bf5@sv-mensa-ical
 DESCRIPTION:WORLD\n-----\nBetriebsferien\n"Weihnachten und Neujahr" Frohe 
  Festtage und einen guten Rutsch. Wir sind am Montag\, 04. Januar 2027 wied
  er für euch zurück.
